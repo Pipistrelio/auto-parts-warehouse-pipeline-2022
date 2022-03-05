@@ -1,0 +1,4 @@
+[
+  {"sku": "BX777", "warehouse": "A", "price": 19.5, "stock_qty": 8},
+  {"sku": "CZ555", "warehouse": "B", "price": 45.0, "stock_qty": 4}
+]
